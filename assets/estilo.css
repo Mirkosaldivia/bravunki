@@ -1,0 +1,60 @@
+/* BRAVUNKI: estilo de las tres páginas */
+@font-face{font-family:"Baloo 2";src:url(baloo2-800.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--tinta:#43305c;--crema:#fff9ec;--morado:#6a4bc0;--amarillo:#ffd84d;--cielo:#2f8df0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--tinta);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,nav,.boton{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:800;line-height:1.15}
+h1{font-size:clamp(32px,5vw,46px);margin:0}
+h2{font-size:clamp(23px,3vw,30px);margin:0 0 8px}
+h3{font-size:21px;margin:10px 0 0}
+p{margin:0 0 14px}
+img{display:block;max-width:100%;height:auto}
+a{overflow-wrap:anywhere;color:var(--morado);text-underline-offset:3px}
+a:focus-visible{outline:4px solid var(--amarillo);outline-offset:3px;border-radius:6px}
+.ancho{max-width:1120px;margin-inline:auto;padding-inline:20px}
+
+/* Barra de navegación */
+.barra{background:var(--tinta)}
+.barra .ancho{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding-block:8px}
+.barra img{width:150px}
+.barra nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:auto}
+.barra nav a{color:#fff;text-decoration:none;padding:9px 0}
+.barra nav a:hover,.barra [aria-current]{text-decoration:underline;text-decoration-color:var(--amarillo);text-decoration-thickness:3px}
+
+/* Portada */
+.portada{background:linear-gradient(#2f8df0,#a9e4ff 78%);text-align:center;padding:36px 20px 0;position:relative;overflow:hidden}
+.portada::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-70px;height:190px;background:#5cbd4f;border-radius:50% 50% 0 0/100% 100% 0 0}
+.portada .logo{width:min(620px,88%);margin:0 auto}
+.portada h1{color:var(--tinta);margin:10px 0 4px}
+.portada p{color:#2b1c40;font-size:19px;max-width:44ch;margin:0 auto}
+.portada .heroes{position:relative;z-index:1;width:min(860px,96%);margin:16px auto 0;padding-bottom:18px}
+.franja{padding-block:56px}
+.personajes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 20px;list-style:none;padding:0;margin:26px 0 0}
+.personajes img{width:100%;aspect-ratio:1;object-fit:cover;border:4px solid #3b2352;border-radius:22px}
+.personajes p{font-size:15px;line-height:1.4;margin:2px 0 0}
+.familias{background:var(--morado);color:#fff}
+.familias dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 36px;margin:22px 0 28px}
+.familias dt{font:800 21px/1.2 "Baloo 2","Trebuchet MS",sans-serif;color:var(--amarillo)}
+.familias dd{margin:4px 0 0}
+.boton{display:inline-block;background:var(--amarillo);color:var(--tinta);text-decoration:none;padding:13px 26px;border-radius:18px;font-size:19px;margin:0 10px 10px 0}
+.boton:hover{background:#ffe57f}
+
+/* Páginas legales */
+.titulo{background:var(--cielo);background:linear-gradient(#2f8df0,#8fd6ff);padding-block:38px 34px}
+.titulo h1{color:#241637}
+.titulo p{color:#241637;margin:8px 0 0}
+.titulo a{color:#241637;font-weight:700}
+.estrecho{max-width:760px}
+.legal{max-width:760px;margin-inline:auto;padding:36px 20px 20px}
+.legal section{margin-bottom:30px}
+.legal ul{margin:0 0 14px;padding-left:22px}
+.legal li{margin-bottom:6px}
+.resumen{background:#fff;border:3px solid var(--tinta);border-radius:20px;padding:20px 22px 8px}
+.ingles{border-top:3px solid var(--tinta);padding-top:34px;margin-top:44px}
+
+footer{background:var(--tinta);color:#f3ecff;padding-block:30px;font-size:15px}
+footer a{color:var(--amarillo)}
+footer p{margin:0 0 8px}
+@media(max-width:560px){.barra nav{margin-left:0}.franja{padding-block:42px}.personajes{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
